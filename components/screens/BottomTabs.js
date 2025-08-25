@@ -10,7 +10,6 @@ import TaleScreen from './TalesScreen';
 import ScaryTalesScreen from './ScaryTalesScreen';
 import StorytellingScreen from './storytellingScreen';
 import CountdownScreen from './CountdownScreen';
-
 const Tab = createBottomTabNavigator();
 const MyTalesStack = createStackNavigator();
 function MyTalesStackScreen() {
