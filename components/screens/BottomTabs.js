@@ -5,7 +5,7 @@ import { Ionicons } from '@expo/vector-icons';
 import colors from './styles/colors';
 import ProfileScreen from './profileScreen';
 import PickYourTaleScreen from './pickyourtalesScreen';
-import YourTalesScreen from './yourtalesScreen';
+import YourTalesScreen from './yourtalesScreen';  
 import TaleScreen from './TalesScreen';
 import ScaryTalesScreen from './ScaryTalesScreen';
 import StorytellingScreen from './storytellingScreen';
